@@ -1,0 +1,54 @@
+[
+  {
+    "id": 1,
+    "name": "Ana García",
+    "role": "Directora Creativa",
+    "bio": "Con más de 10 años de experiencia en diseño digital y branding. Apasionada por crear experiencias visuales impactantes.",
+    "image": "/api/placeholder/200/200",
+    "social": {
+      "email": "ana@creative.com",
+      "linkedin": "https://linkedin.com/in/ana-garcia",
+      "twitter": "https://twitter.com/anagarciacreative"
+    },
+    "skills": ["Diseño Gráfico", "Branding", "UX Design", "Dirección Creativa"]
+  },
+  {
+    "id": 2,
+    "name": "Carlos Ruiz",
+    "role": "Lead Developer",
+    "bio": "Especialista en desarrollo web moderno con experiencia en React, Node.js y arquitecturas escalables.",
+    "image": "/api/placeholder/200/200",
+    "social": {
+      "email": "carlos@creative.com",
+      "linkedin": "https://linkedin.com/in/carlos-ruiz",
+      "github": "https://github.com/carlosruiz"
+    },
+    "skills": ["React", "Node.js", "TypeScript", "DevOps"]
+  },
+  {
+    "id": 3,
+    "name": "María López",
+    "role": "UX Designer",
+    "bio": "Experta en investigación de usuarios y diseño de experiencias digitales centradas en el ser humano.",
+    "image": "/api/placeholder/200/200",
+    "social": {
+      "email": "maria@creative.com",
+      "linkedin": "https://linkedin.com/in/maria-lopez",
+      "dribbble": "https://dribbble.com/marialopez"
+    },
+    "skills": ["User Research", "Wireframing", "Prototipado", "Usability Testing"]
+  },
+  {
+    "id": 4,
+    "name": "Pedro Martínez",
+    "role": "Brand Strategist",
+    "bio": "Estratega de marca con experiencia en posicionamiento y comunicación digital para empresas de diversos sectores.",
+    "image": "/api/placeholder/200/200",
+    "social": {
+      "email": "pedro@creative.com",
+      "linkedin": "https://linkedin.com/in/pedro-martinez",
+      "twitter": "https://twitter.com/pedromartinez"
+    },
+    "skills": ["Brand Strategy", "Marketing Digital", "Content Strategy", "Análisis de Mercado"]
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "text": "El equipo transformó completamente nuestra presencia digital. Superaron todas nuestras expectativas con un diseño innovador y funcional. La atención al detalle fue excepcional.",
+    "author": "Laura Sánchez",
+    "company": "TechCorp",
+    "position": "CEO",
+    "rating": 5,
+    "date": "2024-01-15"
+  },
+  {
+    "id": 2,
+    "text": "Profesionales excepcionales con una visión creativa increíble. Recomendados 100%. Su enfoque en UX/UI hizo que nuestra aplicación fuera un éxito inmediato.",
+    "author": "Miguel Ángel",
+    "company": "StartupXYZ",
+    "position": "Product Manager",
+    "rating": 5,
+    "date": "2024-02-20"
+  },
+  {
+    "id": 3,
+    "text": "La atención al detalle y la calidad del trabajo son impresionantes. ¡Brillantes! Nuestro rebranding nos posicionó como líderes en nuestro sector.",
+    "author": "Carmen Rodríguez",
+    "company": "FashionBrand",
+    "position": "Marketing Director",
+    "rating": 5,
+    "date": "2024-03-10"
+  },
+  {
+    "id": 4,
+    "text": "Trabajar con ellos fue una experiencia increíble. Entendieron perfectamente nuestras necesidades y entregaron un producto que superó nuestras expectativas.",
+    "author": "David Fernández",
+    "company": "EcoTech",
+    "position": "CTO",
+    "rating": 4,
+    "date": "2024-01-28"
+  },
+  {
+    "id": 5,
+    "text": "Su creatividad y technical expertise son incomparables. La plataforma que desarrollaron para nosotros ha revolucionado nuestra forma de trabajar.",
+    "author": "Sofía Martínez",
+    "company": "HealthPlus",
+    "position": "Operations Manager",
+    "rating": 5,
+    "date": "2024-02-05"
+  },
+  {
+    "id": 6,
+    "text": "Excelente equipo de trabajo. Su capacidad para entender nuestro negocio y traducirlo en soluciones digitales es asombrosa.",
+    "author": "Roberto Gómez",
+    "company": "BuildCorp",
+    "position": "Project Manager",
+    "rating": 5,
+    "date": "2024-03-15"
+  }
+]

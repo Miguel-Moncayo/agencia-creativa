@@ -1,0 +1,65 @@
+version: '3.8'
+
+services:
+  # Frontend (Next.js)
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - FRONTEND_URL=http://localhost:3000
+    depends_on:
+      - backend
+    networks:
+      - creative-agency-network
+
+  # Backend (Express API)
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    ports:
+      - "3001:3001"
+    environment:
+      - NODE_ENV=production
+      - PORT=3001
+      - FRONTEND_URL=http://localhost:3000
+    volumes:
+      - ./backend/data:/app/data
+    networks:
+      - creative-agency-network
+
+  # Database (PostgreSQL - opcional)
+  database:
+    image: postgres:15-alpine
+    environment:
+      - POSTGRES_DB=creative_agency
+      - POSTGRES_USER=creative_user
+      - POSTGRES_PASSWORD=creative_password
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    networks:
+      - creative-agency-network
+
+  # Redis (opcional para caché)
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    networks:
+      - creative-agency-network
+
+volumes:
+  postgres_data:
+  redis_data:
+
+networks:
+  creative-agency-network:
+    driver: bridge

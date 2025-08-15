@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "E-commerce Moderno",
+    "category": "Diseño Web",
+    "description": "Plataforma de e-commerce completa con diseño moderno y funcionalidades avanzadas de compra y gestión de inventario.",
+    "image": "/api/placeholder/400/300",
+    "technologies": ["React", "Node.js", "MongoDB", "Stripe"],
+    "url": "#",
+    "featured": true
+  },
+  {
+    "id": 2,
+    "title": "App Móvil Innovadora",
+    "category": "UX/UI Design",
+    "description": "Aplicación móvil con diseño intuitivo y experiencia de usuario optimizada para dispositivos iOS y Android.",
+    "image": "/api/placeholder/400/300",
+    "technologies": ["React Native", "Firebase", "TypeScript"],
+    "url": "#",
+    "featured": true
+  },
+  {
+    "id": 3,
+    "title": "Rebranding Corporativo",
+    "category": "Branding",
+    "description": "Transformación completa de la identidad visual de una empresa establecida, incluyendo logotipo, colores y estrategia de marca.",
+    "image": "/api/placeholder/400/300",
+    "technologies": ["Adobe Creative Suite", "Figma", "Brand Strategy"],
+    "url": "#",
+    "featured": false
+  },
+  {
+    "id": 4,
+    "title": "Plataforma Digital",
+    "category": "Desarrollo",
+    "description": "Sistema web completo para gestión de contenido y usuarios con panel de administración intuitivo.",
+    "image": "/api/placeholder/400/300",
+    "technologies": ["Next.js", "Prisma", "PostgreSQL", "Docker"],
+    "url": "#",
+    "featured": true
+  },
+  {
+    "id": 5,
+    "title": "Sitio Web Corporativo",
+    "category": "Diseño Web",
+    "description": "Sitio web corporativo elegante con animaciones avanzadas y optimización para motores de búsqueda.",
+    "image": "/api/placeholder/400/300",
+    "technologies": ["Next.js", "Tailwind CSS", "Framer Motion"],
+    "url": "#",
+    "featured": false
+  },
+  {
+    "id": 6,
+    "title": "Dashboard Analítico",
+    "category": "Desarrollo",
+    "description": "Panel de control interactivo para visualización de datos en tiempo real con gráficos dinámicos.",
+    "image": "/api/placeholder/400/300",
+    "technologies": ["Vue.js", "D3.js", "Express", "WebSocket"],
+    "url": "#",
+    "featured": false
+  }
+]

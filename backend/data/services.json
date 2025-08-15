@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "title": "Diseño Web",
+    "description": "Creamos sitios web impresionantes y funcionales que cautivan a tu audiencia. Nuestro enfoque se centra en la experiencia del usuario y la optimización para conversiones.",
+    "icon": "🎨",
+    "features": ["Diseño responsive", "Optimización SEO", "Rendimiento optimizado", "Compatibilidad cross-browser"]
+  },
+  {
+    "id": 2,
+    "title": "Branding",
+    "description": "Construímos marcas memorables que destacan en un mercado competitivo. Desde la identidad visual hasta la estrategia de comunicación completa.",
+    "icon": "🚀",
+    "features": ["Identidad visual", "Estrategia de marca", "Diseño de logotipo", "Manual de marca"]
+  },
+  {
+    "id": 3,
+    "title": "UX/UI Design",
+    "description": "Diseñamos experiencias de usuario intuitivas y atractivas. Cada interacción está cuidadosamente diseñada para ofrecer la mejor experiencia posible.",
+    "icon": "✨",
+    "features": ["User research", "Wireframing", "Prototipado", "Testing de usabilidad"]
+  },
+  {
+    "id": 4,
+    "title": "Desarrollo",
+    "description": "Desarrollamos soluciones digitales robustas y escalables. Utilizamos las últimas tecnologías para garantizar el mejor rendimiento y seguridad.",
+    "icon": "💻",
+    "features": ["Frontend moderno", "Backend robusto", "Base de datos", "API integración"]
+  }
+]
